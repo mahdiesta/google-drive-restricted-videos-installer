@@ -1,9 +1,9 @@
 # CyberShells Drive Downloader - installs or updates the extension files.
-# Run:  irm https://raw.githubusercontent.com/xl337x/google-drive-restricted-videos-installer/main/install.ps1 | iex
+# Run:  irm https://raw.githubusercontent.com/mahdiesta/google-drive-restricted-videos-installer/main/install.ps1 | iex
 & {
     $ErrorActionPreference = 'Stop'
     $ProgressPreference = 'SilentlyContinue'
-    $repo = 'xl337x/google-drive-restricted-videos-installer'
+    $repo = 'mahdiesta/google-drive-restricted-videos-installer'
     $target = Join-Path $HOME '1337'
     $temp = Join-Path ([IO.Path]::GetTempPath()) ('1337-' + [guid]::NewGuid().ToString('N'))
 
