@@ -11,7 +11,7 @@ Save a Google Drive video as a single MP4 with picture and sound.
 Paste this into PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/xl337x/google-drive-restricted-videos-installer/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/mahdiesta/google-drive-restricted-videos-installer/main/install.ps1 | iex
 ```
 
 It puts the extension in a `1337` folder in your user folder, copies that path and opens Chrome.
